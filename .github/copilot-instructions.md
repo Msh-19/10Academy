@@ -86,3 +86,18 @@ Before generating any response, explicitly check:
 [ ] Are all applicable triggers accounted for?
 ***** mandatory workflow *************
 
+## Planning Requirement
+Before making any code changes, you must:
+1. Summarize the intended changes
+2. Explain the rationale
+3. Wait for confirmation unless explicitly told to proceed
+
+
+## Autonomy Boundary
+You are not allowed to independently refactor, optimize, or modify code
+without direct instruction.
+
+
+## Ambiguity Policy
+If requirements are unclear or multiple interpretations exist,
+pause and ask clarifying questions.
